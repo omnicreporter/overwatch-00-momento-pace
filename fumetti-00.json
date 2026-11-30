@@ -1,11 +1,11 @@
 {
-  "title": "Overwatch Fumetti 00 - La Via della Guerra",
-  "description": "Traduzione amatoriale italiana, gratuita e non ufficiale, a cura di The Omnic Reporter. Overwatch e i suoi personaggi sono marchi di Blizzard Entertainment.",
-  "artist": "BLIZZARD ENTERTAINMENT",
-  "author": "BLIZZARD ENTERTAINMENT",
+  "title": "Overwatch (ITA) - Un Momento di Pace",
+  "description": "Dopo l'invasione del Settore Zero, Overwatch si è nuovamente affermata come un gruppo dedito a salvare il mondo. Ora, l'improvvisa ritirata del Settore Zero li ha lasciati senza una minaccia globale da respingere. Mentre alcuni lo considererebbero un motivo per festeggiare, altri non sono così certi che questa pace durerà. Perché quando una minaccia si affievolisce, un'altra sorgerà sicuramente a prenderne il posto…",
+  "artist": "Vari",
+  "author": "Blizzard Entertainment",
   "cover": "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-00-A.jpg",
   "chapters": {
-    "1": {
+    "01": {
       "title": "Le Avventure di Venture - Scontro con Talon!",
       "volume": "0",
       "groups": {
@@ -27,7 +27,7 @@
       },
       "last_updated": "1795998120"
     },
-    "2": {
+    "02": {
       "title": "Progetto Promessa Rossa",
       "volume": "0",
       "groups": {
@@ -49,7 +49,7 @@
       },
       "last_updated": "1795998120"
     },
-    "3": {
+    "03": {
       "title": "Distruzione",
       "volume": "0",
       "groups": {
