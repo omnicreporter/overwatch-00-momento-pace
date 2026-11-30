@@ -1,1 +1,75 @@
-
+{
+  "title": "Overwatch Fumetti 00 - La Via della Guerra",
+  "description": "Traduzione amatoriale italiana, gratuita e non ufficiale, a cura di The Omnic Reporter. Overwatch e i suoi personaggi sono marchi di Blizzard Entertainment.",
+  "artist": "BLIZZARD ENTERTAINMENT",
+  "author": "BLIZZARD ENTERTAINMENT",
+  "cover": "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-00-A.jpg",
+  "chapters": {
+    "1": {
+      "title": "Le Avventure di Venture - Scontro con Talon!",
+      "volume": "0",
+      "groups": {
+        "The Omnic Reporter": [
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-00-A.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-00-B.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-01.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-02.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-03.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-04.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-05.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-06.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-07.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-08.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-09.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-10.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2001/Pag-END.jpg"
+        ]
+      },
+      "last_updated": "1795998120"
+    },
+    "2": {
+      "title": "Progetto Promessa Rossa",
+      "volume": "0",
+      "groups": {
+        "The Omnic Reporter": [
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-00-A.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-00-B.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-01.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-02.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-03.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-04.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-05.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-06.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-07.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-08.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-09.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-10.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2002/Pag-END.jpg"
+        ]
+      },
+      "last_updated": "1795998120"
+    },
+    "3": {
+      "title": "Distruzione",
+      "volume": "0",
+      "groups": {
+        "The Omnic Reporter": [
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-00-A.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-00-B.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-01.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-02.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-03.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-04.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-05.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-06.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-07.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-08.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-09.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-10.jpg",
+          "https://raw.githubusercontent.com/omnicreporter/overwatch-00-momento-pace/main/OW%20Fumetti-ITA%20%5B00%5D%20-%2003/Pag-END.jpg"
+        ]
+      },
+      "last_updated": "1795998120"
+    }
+  }
+}
